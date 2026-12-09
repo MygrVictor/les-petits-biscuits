@@ -33,6 +33,17 @@ const Footer = () => {
             <address className="text-xs text-charcoal-400 mt-1 not-italic">
               11 rue de l'Église, 44210 Pornic
             </address>
+            <p className="text-xs text-charcoal-400 mt-1">
+              Site réalisé par{" "}
+              <a
+                href="https://hvcagency.fr"
+                target="_blank"
+                rel="noopener"
+                className="hover:text-gold transition-colors"
+              >
+                HVC Agency
+              </a>
+            </p>
           </div>
         </div>
       </div>
